@@ -27,7 +27,7 @@ export const jsonld: unknown[] = [
     areaServed: 'CO',
     audience: { '@type': 'BusinessAudience', audienceType: 'Tiendas, marcas y empresas de servicios en Colombia' },
     description:
-      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, e historias en Facebook e Instagram; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista; estadísticas de Instagram y TikTok, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
+      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, historias en Facebook e Instagram y colaboradores en Instagram; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista; estadísticas de Instagram y TikTok, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
   },
 ];
 
@@ -44,7 +44,7 @@ export function Contenido() {
               Tu Facebook, Instagram y TikTok, <em>desde un solo panel</em>.
             </h1>
             <p className="lead">
-              Publica y programa en las tres redes, responde comentarios y mensajes, y deja que las preguntas de siempre se respondan solas con reglas que escribes tú, sin inteligencia artificial. Hoy atiende las redes de Hit-Air Colombia y Ekivibes.
+              Publica y programa en las tres redes, responde comentarios y mensajes, y deja que las preguntas de siempre se respondan solas con reglas que escribes tú, sin inteligencia artificial. Conectas la página de Facebook y el Instagram de tu empresa, como ya lo hacen Hit-Air Colombia y Ekivibes.
             </p>
             <div className="hero-acciones">
               <a className="btn btn-primario" href="/reservar/">
@@ -98,6 +98,89 @@ export function Contenido() {
         </div>
       </section>
 
+      <section id="por-red" className="seccion">
+        <div className="envoltura">
+          <div className="cabecera">
+            <p className="eyebrow">Facebook, Messenger e Instagram</p>
+            <h2>Lo que haces en cada red, sin salir del panel.</h2>
+            <p className="lead">Conectas la página de Facebook de tu empresa y, con ella, su Messenger y su cuenta de Instagram. Desde ese momento, tú y tu equipo hacen todo esto desde un solo lugar.</p>
+          </div>
+          <div className="dos-columnas">
+            <div className="caja">
+              <h3>En tu página de Facebook y en Messenger</h3>
+              <ul>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Conectar tu página.</b> Eliges la página de tu empresa, y sus comentarios, publicaciones y mensajes nuevos te llegan al momento.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Ver publicaciones y comentarios.</b> Lo que publica la página y lo que le comentan, leído en vivo.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Publicar.</b> Publicaciones con una o varias fotos, videos e historias con foto, ahora o programadas.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Moderar comentarios.</b> Respondes como la página, corriges tus respuestas, ocultas, vuelves a mostrar y eliminas.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Messenger.</b> Lees las conversaciones y las respondes desde el panel o con tus reglas, hasta 24 horas después del último mensaje de la persona.
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <div className="caja">
+              <h3>En tu cuenta de Instagram</h3>
+              <ul>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Perfil y publicaciones.</b> El perfil de la cuenta y lo que ha publicado, leídos en vivo.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Publicar.</b> Fotos, carruseles, reels e historias, con cuentas colaboradoras en las publicaciones y los reels.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Comentarios.</b> Comentas, respondes, ocultas, vuelves a mostrar y eliminas. Instagram no deja editar el texto de un comentario.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Mensajes directos.</b> Lees y respondes las conversaciones, con las preguntas al abrir el chat y el agradecimiento a quien te menciona en su historia.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Estadísticas.</b> Seguidores, alcance, visualizaciones e interacciones de la cuenta y de cada publicación.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <p className="nota">La cuenta de Instagram debe ser profesional y estar conectada a la página. Tu página, tu cuenta y sus seguidores siguen siendo de tu empresa.</p>
+        </div>
+      </section>
+
       <section id="que-hace" className="seccion suave">
         <div className="envoltura">
           <div className="cabecera">
@@ -109,7 +192,7 @@ export function Contenido() {
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-calendario" /></svg></span>
               <h3>Publicar y programar</h3>
-              <p>Foto, carrusel de hasta diez fotos o reel, en Facebook, Instagram, TikTok o las tres, y también historias en Facebook e Instagram, ahora o con fecha y hora. Si una red falla por algo pasajero, la programada se reintenta sola.</p>
+              <p>Foto, carrusel de hasta diez fotos o reel, en Facebook, Instagram, TikTok o las tres, y también historias en Facebook e Instagram, ahora o con fecha y hora. En Instagram invitas hasta tres cuentas como colaboradoras de una publicación o de un reel. Si una red falla por algo pasajero, la programada se reintenta sola.</p>
             </article>
             <article className="baldosa ancha">
               <span className="icono"><svg className="ico"><use href="#i-capas" /></svg></span>
@@ -129,7 +212,7 @@ export function Contenido() {
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-usuarios" /></svg></span>
               <h3>Mensajes de Messenger e Instagram</h3>
-              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel. Cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
+              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel. Lo que llega aparece en el panel al momento, sin recargar, y cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
             </article>
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-grafico" /></svg></span>
@@ -188,7 +271,7 @@ export function Contenido() {
                 </span>
               </li>
             </ul>
-            <p className="nota">Opera hoy en las páginas y cuentas de nuestras marcas. Para la página y el Instagram de tu empresa, Meta debe aprobar además el acceso avanzado de nuestra app, y la cuenta de Instagram debe ser profesional y estar conectada a la página.</p>
+            <p className="nota">Funciona en la página de Facebook de tu empresa y en la cuenta de Instagram conectada a ella. La cuenta de Instagram debe ser profesional.</p>
           </div>
           <div className="marco">
             <div className="publicacion" role="img" aria-label="Ilustración de una publicación con comentarios: las preguntas por el precio y por los envíos reciben respuestas automáticas.">
@@ -343,7 +426,7 @@ export function Contenido() {
           <ol className="pasos pasos-3">
             <li>
               <h3>Compartes tu página</h3>
-              <p>Desde la configuración de tu negocio en Meta compartes con Soulbyte tu página de Facebook y la cuenta profesional de Instagram conectada a ella.</p>
+              <p>En la configuración de tu negocio en Meta agregas a Soulbyte como socio y le compartes tu página de Facebook y la cuenta profesional de Instagram conectada a ella. No entregas contraseñas.</p>
             </li>
             <li>
               <h3>La habilitamos en tu panel</h3>
@@ -394,7 +477,7 @@ export function Contenido() {
             </details>
             <details>
               <summary>¿Sirve para cualquier página?</summary>
-              <p>Para la página de Facebook de tu empresa y la cuenta profesional de Instagram conectada a ella. Hoy opera en las cuentas de nuestras marcas; para las de otra empresa, Meta debe aprobar además el acceso avanzado de nuestra app. En TikTok, la cuenta de tu empresa autoriza la conexión por su lado.</p>
+              <p>Para la página de Facebook de tu empresa y la cuenta profesional de Instagram conectada a ella. En TikTok, la cuenta de tu empresa autoriza la conexión por su lado.</p>
             </details>
             <details>
               <summary>¿Cuánto cuesta?</summary>
