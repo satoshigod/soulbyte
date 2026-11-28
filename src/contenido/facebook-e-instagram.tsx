@@ -270,6 +270,18 @@ export function Contenido() {
                   <b>Una persona cuando hace falta.</b> «Hablar con alguien» avisa a tu equipo y el asistente deja de responderle solo a esa persona. Con «stop» no le vuelve a responder hasta que escriba «hola».
                 </span>
               </li>
+              <li>
+                <svg className="ico"><use href="#i-check" /></svg>
+                <span>
+                  <b>Quien pregunta queda para seguimiento.</b> Si lo enciendes, quien recibe la respuesta de una regla, elige una opción del menú o pide hablar con alguien queda en tu lista de Solicitudes, con el tema por el que preguntó y un botón para escribirle. Una por persona cada 30 días, sin repetidos.
+                </span>
+              </li>
+              <li>
+                <svg className="ico"><use href="#i-check" /></svg>
+                <span>
+                  <b>«¿Cómo va mi pedido?» en el mismo chat.</b> Con tu tienda en línea conectada, quien escribe «pedido 84» y el correo de su compra recibe el estado y la guía por Messenger o por Instagram. Si no se puede confirmar, pasa a una persona de tu equipo.
+                </span>
+              </li>
             </ul>
             <p className="nota">Funciona en la página de Facebook de tu empresa y en la cuenta de Instagram conectada a ella. La cuenta de Instagram debe ser profesional.</p>
           </div>
@@ -387,6 +399,10 @@ export function Contenido() {
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>Pasar de 120 respuestas automáticas por hora en tu negocio.</span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>Decir algo de un pedido sin que tu tienda confirme que es de quien pregunta, ni responderlo en un comentario.</span>
                 </li>
               </ul>
             </div>
