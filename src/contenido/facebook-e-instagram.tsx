@@ -153,7 +153,7 @@ export function Contenido() {
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Publicar.</b> Fotos, carruseles, reels e historias, con colaboradores cuando quieras.
+                    <b>Publicar.</b> Fotos, carruseles, reels e historias, con cuentas colaboradoras en las publicaciones y los reels.
                   </span>
                 </li>
                 <li>
