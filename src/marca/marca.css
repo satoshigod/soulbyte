@@ -620,3 +620,16 @@ form.ficha .opcional { font-weight: 400; color: var(--tinta-3); }
 @media (max-width: 1120px) {
   .menu .desplegable-lista.dos-col > a.fila-completa, .menu .desplegable-lista.dos-col > a.fila-completa:hover { background: none; }
 }
+
+/* us.soulbyte.app: sello «USA» junto al logo, enlace al sitio de Colombia en la barra de aviso y ayuda del celular. */
+.marca-pais { font-family: var(--texto); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; color: var(--esmeralda-2, var(--esmeralda)); background: var(--esmeralda-tenue); border-radius: 999px; padding: 0.18rem 0.5rem; margin-left: 0.1rem; }
+.pie .marca-pais { color: var(--menta); background: rgba(255, 255, 255, 0.08); }
+.anuncio .pais { display: inline-block; margin-left: 0.8rem; padding-left: 0.8rem; border-left: 1px solid rgba(255, 255, 255, 0.28); font-weight: 600; }
+form.ficha .ayuda-campo { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--tinta-3); }
+@media (max-width: 560px) {
+  .anuncio .anuncio-extra { display: none; }
+  .anuncio .pais { margin-left: 0.6rem; padding-left: 0.6rem; }
+}
+@media (max-width: 440px) {
+  .anuncio .anuncio-cta { display: none; }
+}
