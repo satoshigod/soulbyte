@@ -27,7 +27,7 @@ export const jsonld: unknown[] = [
     areaServed: 'CO',
     audience: { '@type': 'BusinessAudience', audienceType: 'Tiendas, marcas y empresas de servicios en Colombia' },
     description:
-      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, historias en Facebook e Instagram y colaboradores en Instagram; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista; estadísticas de Instagram y TikTok, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
+      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, e historias en Facebook e Instagram; en Instagram, colaboradores, música en los reels, reel de prueba, encuesta o pregunta para comentar, etiquetas de colaboración pagada y de hecho con IA, e invitaciones para colaborar; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista; estadísticas de Instagram y TikTok y comparación con otras cuentas de Instagram, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones y respuestas a historias de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
   },
 ];
 
@@ -153,25 +153,31 @@ export function Contenido() {
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Publicar.</b> Fotos, carruseles, reels e historias, con cuentas colaboradoras en las publicaciones y los reels.
+                    <b>Publicar.</b> Fotos, carruseles, reels e historias, con cuentas colaboradoras, música en los reels, reel de prueba, encuesta o pregunta para comentar, y las etiquetas de colaboración pagada y de hecho con IA.
                   </span>
                 </li>
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Comentarios.</b> Comentas, respondes, ocultas, vuelves a mostrar y eliminas. Instagram no deja editar el texto de un comentario.
+                    <b>Comentarios.</b> Comentas, respondes, ocultas, vuelves a mostrar y eliminas. Instagram no deja editar el texto de un comentario. Las respuestas a tu pregunta para comentar se señalan en el hilo.
                   </span>
                 </li>
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Mensajes directos.</b> Lees y respondes las conversaciones, con las preguntas al abrir el chat y el agradecimiento a quien te menciona en su historia.
+                    <b>Mensajes directos.</b> Lees y respondes las conversaciones, también con fotos o un PDF, con las preguntas al abrir el chat, el agradecimiento a quien te menciona en su historia y la respuesta a quien responde tus historias.
                   </span>
                 </li>
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Estadísticas.</b> Seguidores, alcance, visualizaciones e interacciones de la cuenta y de cada publicación.
+                    <b>Invitaciones para colaborar.</b> Aceptas o rechazas desde el panel las que te hacen otras cuentas para salir en sus publicaciones.
+                  </span>
+                </li>
+                <li>
+                  <svg className="ico"><use href="#i-check-circulo" /></svg>
+                  <span>
+                    <b>Estadísticas.</b> Seguidores, alcance, visualizaciones, reposts e interacciones de la cuenta y de cada publicación, cuántos se van de un reel antes de 3 segundos y los números de las historias al aire. Y te comparas con otras cuentas profesionales, como las de tu competencia.
                   </span>
                 </li>
               </ul>
@@ -199,6 +205,11 @@ export function Contenido() {
               <h3>Un texto, tres redes</h3>
               <p>Escribes una vez y ves cómo sale en cada red antes de publicar. En Instagram y TikTok, donde los enlaces no se pueden tocar, pasan a «el enlace de la bio»; Instagram se queda con hasta 30 hashtags y Facebook con los tres primeros de un bloque al final, y cada red recibe su largo. Si quieres, cambias a mano el texto de una red.</p>
             </article>
+            <article className="baldosa ancha">
+              <span className="icono"><svg className="ico"><use href="#i-rayo" /></svg></span>
+              <h3>Opciones de Instagram</h3>
+              <p>Música o el sonido de otro reel en tus reels, reel de prueba para mostrárselo primero a quienes no te siguen, encuesta o pregunta para comentar —con el resultado de la encuesta y las respuestas a la vista en el panel— y las etiquetas de colaboración pagada y de hecho con IA.</p>
+            </article>
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-imagen" /></svg></span>
               <h3>Llevar a Facebook y a TikTok</h3>
@@ -212,12 +223,17 @@ export function Contenido() {
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-usuarios" /></svg></span>
               <h3>Mensajes de Messenger e Instagram</h3>
-              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel. Lo que llega aparece en el panel al momento, sin recargar, y cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
+              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel: por Instagram también con fotos o un PDF, y en las dos citando un mensaje puntual. Lo que llega aparece al momento, sin recargar; si lo enciendes, la persona ve «visto» y «escribiendo…», y cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
             </article>
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-grafico" /></svg></span>
               <h3>Estadísticas de Instagram y TikTok</h3>
-              <p>Seguidores, alcance, visualizaciones, visitas al perfil e interacciones de 7, 14 o 28 días, y los números de cada publicación.</p>
+              <p>Seguidores, alcance, visualizaciones, visitas al perfil e interacciones de 7, 14 o 28 días, y los números de cada publicación. En Instagram, también los reposts, cuántos se van de un reel antes de 3 segundos y las historias al aire con los toques en su enlace.</p>
+            </article>
+            <article className="baldosa">
+              <span className="icono"><svg className="ico"><use href="#i-porcentaje" /></svg></span>
+              <h3>Comparar con otras cuentas</h3>
+              <p>Tu cuenta de Instagram al lado de hasta cinco cuentas profesionales, como las de tu competencia: seguidores, cuánto publican, me gusta y comentarios por publicación, interacción y vistas por reel.</p>
             </article>
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-campana" /></svg></span>
@@ -262,6 +278,12 @@ export function Contenido() {
                 <svg className="ico"><use href="#i-check" /></svg>
                 <span>
                   <b>Menciones de Instagram.</b> Agradece por mensaje a quien te menciona en su historia y te avisa cuando te mencionan en comentarios o publicaciones.
+                </span>
+              </li>
+              <li>
+                <svg className="ico"><use href="#i-check" /></svg>
+                <span>
+                  <b>Respuestas a tus historias.</b> A quien responde una historia de tu Instagram le contestas con tu texto, una vez al día, y cada historia al aire puede tener su propia respuesta.
                 </span>
               </li>
               <li>
@@ -485,7 +507,7 @@ export function Contenido() {
             </details>
             <details>
               <summary>¿Qué puedo publicar y programar?</summary>
-              <p>Fotos, carruseles de hasta diez fotos, reels e historias, ahora o con fecha y hora. El carrusel sale en Instagram como carrusel, en Facebook como una publicación con varias fotos y en TikTok como carrusel de fotos; el reel, como video en Facebook y en TikTok. Las historias van a Instagram y, las de foto, también a Facebook.</p>
+              <p>Fotos, carruseles de hasta diez fotos, reels e historias, ahora o con fecha y hora. El carrusel sale en Instagram como carrusel, en Facebook como una publicación con varias fotos y en TikTok como carrusel de fotos; el reel, como video en Facebook y en TikTok. Las historias van a Instagram y, las de foto, también a Facebook. En Instagram, además, música en los reels, reel de prueba, encuesta o pregunta para comentar y las etiquetas de colaboración pagada y de hecho con IA; la de colaboración pagada pide tener activadas las herramientas de contenido de marca de tu cuenta.</p>
             </details>
             <details>
               <summary>¿Tengo que escribir un texto para cada red?</summary>
