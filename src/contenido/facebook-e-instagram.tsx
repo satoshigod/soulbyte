@@ -27,7 +27,7 @@ export const jsonld: unknown[] = [
     areaServed: 'CO',
     audience: { '@type': 'BusinessAudience', audienceType: 'Tiendas, marcas y empresas de servicios en Colombia' },
     description:
-      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, e historias en Facebook e Instagram; en Instagram, colaboradores, música en los reels, reel de prueba, encuesta o pregunta para comentar, etiquetas de colaboración pagada y de hecho con IA, e invitaciones para colaborar; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista; estadísticas de Instagram y TikTok y comparación con otras cuentas de Instagram, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones y respuestas a historias de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
+      'Panel para la página de Facebook, la cuenta profesional de Instagram y la cuenta de TikTok de una empresa: publicaciones con fotos, carruseles y reels, ahora o programadas, en una red o en las tres con el texto ajustado a cada una, e historias en Facebook e Instagram; en Instagram, colaboradores, música en los reels, reel de prueba, encuesta o pregunta para comentar, etiquetas de colaboración pagada y de hecho con IA, e invitaciones para colaborar; publicaciones de Instagram llevadas a Facebook y a TikTok; comentarios de las tres redes y mensajes de Messenger e Instagram en un solo lugar, con los comentarios sin responder a la vista y la opción de bloquear o mandar a spam; estadísticas de Instagram y TikTok y comparación con otras cuentas de Instagram, y respuestas automáticas por reglas que escribe la empresa, sin inteligencia artificial: palabras clave, menú del chat, preguntas al abrir el chat, menciones y respuestas a historias de Instagram, avisos al equipo, actividad de 30 días y resumen semanal por correo.',
   },
 ];
 
@@ -223,7 +223,7 @@ export function Contenido() {
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-usuarios" /></svg></span>
               <h3>Mensajes de Messenger e Instagram</h3>
-              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel: por Instagram también con fotos o un PDF, y en las dos citando un mensaje puntual. Lo que llega aparece al momento, sin recargar; si lo enciendes, la persona ve «visto» y «escribiendo…», y cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
+              <p>Las conversaciones de las dos bandejas, con respuesta desde el panel: por Instagram también con fotos o un PDF, y en las dos citando un mensaje puntual. Si alguien molesta, lo bloqueas o mandas su chat a spam ahí mismo. Lo que llega aparece al momento, sin recargar; si lo enciendes, la persona ve «visto» y «escribiendo…», y cuando respondes tú, el asistente se hace a un lado con esa persona durante 12 horas.</p>
             </article>
             <article className="baldosa">
               <span className="icono"><svg className="ico"><use href="#i-grafico" /></svg></span>
