@@ -66,7 +66,7 @@ export function Contenido() {
           <h2>Lo que conviene saber</h2>
           <ul className="requisitos">
             <li><svg className="ico"><use href="#i-check-circulo" /></svg><span>Tus clientes, tus pedidos y tus conversaciones siguen siendo de tu negocio.</span></li>
-            <li><svg className="ico"><use href="#i-check-circulo" /></svg><span>Tu número de WhatsApp Business lo conectas tú desde <a href="/conectar/">Conectar WhatsApp</a>, con el registro guiado de Meta.</span></li>
+            <li><svg className="ico"><use href="#i-check-circulo" /></svg><span>Tu número de WhatsApp Business lo conectas tú desde el panel, en WhatsApp → Conexión: la ventana de Meta se abre ahí mismo y, al terminar, el número queda conectado.</span></li>
             <li><svg className="ico"><use href="#i-check-circulo" /></svg><span>Entras siempre desde «Iniciar sesión», arriba a la derecha, con el correo de tu cuenta.</span></li>
           </ul>
         </div>
