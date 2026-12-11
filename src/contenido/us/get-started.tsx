@@ -78,7 +78,7 @@ export function Contenido() {
             </li>
             <li>
               <Ico n="i-check-circulo" />
-              <span>You connect your WhatsApp Business number yourself through Meta’s guided signup: we send you the link.</span>
+              <span>You connect your WhatsApp Business number yourself from the dashboard, under WhatsApp → Conexión: Meta’s signup window opens right there, and the number is connected when you finish.</span>
             </li>
             <li>
               <Ico n="i-check-circulo" />

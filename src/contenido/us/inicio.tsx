@@ -1034,7 +1034,7 @@ export function Contenido() {
                   <b>In production.</b> Two brands selling every day with orders, payments, WhatsApp Business and Google Merchant Center; since September 22, 2026, also Meta measurement, audiences and ad monitoring, and Instagram.
                 </>,
                 <>
-                  <b>Opening now.</b> WhatsApp Business connection for other businesses through Meta’s guided signup, their Facebook Page and Instagram from the dashboard, and Merchant Center sub-accounts per store. Meta ads for other businesses once Meta approves those permissions.
+                  <b>Opening now.</b> Other businesses connect their WhatsApp Business from the dashboard —through Meta’s signup, which opens right there— along with their Facebook Page and Instagram, and get Merchant Center sub-accounts per store. Meta ads for other businesses once Meta approves those permissions.
                 </>,
                 <>
                   <b>Want to be among the first?</b> <a href={EMPEZAR}>Get started</a> and we’ll contact you to complete the setup.
