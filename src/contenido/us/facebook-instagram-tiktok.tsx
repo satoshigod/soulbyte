@@ -30,7 +30,7 @@ const PREGUNTAS: Pregunta[] = [
   { p: 'Do you use AI to reply?', r: 'No. Every reply is a text you write in the dashboard. If a message doesn’t match any rule, the assistant replies that it was received and alerts your team.' },
   { p: 'Do I have to give you my Facebook or Instagram password?', r: 'No. You share your Page with Soulbyte from your business settings at Meta, and you can remove that access anytime. TikTok connects by signing in with your account; we never ask for your password.' },
   { p: 'What happens if a customer wants to talk to a person?', r: 'They tap “Talk to someone” or ask for it, your team gets an alert and the assistant stops replying to that person. If someone on your team answers from the dashboard, the assistant stays quiet with that person for 12 hours.' },
-  { p: 'What can I post and schedule?', r: 'Photos, carousels of up to ten photos, reels and stories, now or for a date and time. A carousel goes to Instagram as a carousel, to Facebook as a multi-photo post and to TikTok as a photo carousel; a reel goes out as video on Facebook and TikTok. Stories go to Instagram and, photo stories, to Facebook too.' },
+  { p: 'What can I post and schedule?', r: 'Photos, carousels of up to ten photos, reels and stories, now or for a date and time. A carousel goes to Instagram as a carousel, to Facebook as a multi-photo post and to TikTok as a photo carousel; a reel goes to Facebook as a Reel when it is vertical and up to 90 seconds long (otherwise as a Page video) and to TikTok as a video. Stories, with a photo or a video, go to Instagram and Facebook; on Facebook, video stories must be vertical.' },
   { p: 'Do I need to write a caption for each network?', r: 'No. You write one and the dashboard adapts it to each network with fixed rules, no AI: links become “link in bio” on Instagram and TikTok, and each network gets its own length and hashtags. Before publishing you see how it looks on each one and can edit any of them by hand.' },
   { p: 'Is the dashboard in English?', r: 'Yes. The social media dashboard works in English or Spanish, depending on each user’s language. The automatic replies are the texts you write, so they can be in English, Spanish or both.' },
   { p: 'Does it work with any page?', r: 'With your business’s Facebook Page and the professional Instagram account connected to it. On TikTok, your business account authorizes the connection on its side.' },
@@ -107,7 +107,7 @@ export function Contenido() {
               items={[
                 it('Connect your Page.', 'Choose your business’s Page, and its new comments, posts and messages reach you instantly.'),
                 it('See posts and comments.', 'What the Page publishes and what people comment, read live.'),
-                it('Post.', 'Posts with one or more photos, videos and photo stories, now or scheduled.'),
+                it('Post.', 'Posts with one or more photos, reels, and photo or video stories, now or scheduled.'),
                 it('Moderate comments.', 'Reply as the Page, edit your replies, hide, unhide and delete.'),
                 it('Messenger.', 'Read conversations and answer them from the dashboard or with your rules, up to 24 hours after the person’s last message.'),
               ]}

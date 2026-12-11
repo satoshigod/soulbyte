@@ -124,7 +124,7 @@ export function Contenido() {
                 <li>
                   <svg className="ico"><use href="#i-check-circulo" /></svg>
                   <span>
-                    <b>Publicar.</b> Publicaciones con una o varias fotos, videos e historias con foto, ahora o programadas.
+                    <b>Publicar.</b> Publicaciones con una o varias fotos, reels e historias con foto o con video, ahora o programadas.
                   </span>
                 </li>
                 <li>
@@ -507,7 +507,7 @@ export function Contenido() {
             </details>
             <details>
               <summary>¿Qué puedo publicar y programar?</summary>
-              <p>Fotos, carruseles de hasta diez fotos, reels e historias, ahora o con fecha y hora. El carrusel sale en Instagram como carrusel, en Facebook como una publicación con varias fotos y en TikTok como carrusel de fotos; el reel, como video en Facebook y en TikTok. Las historias van a Instagram y, las de foto, también a Facebook. En Instagram, además, música en los reels, reel de prueba, encuesta o pregunta para comentar y las etiquetas de colaboración pagada y de hecho con IA; la de colaboración pagada pide tener activadas las herramientas de contenido de marca de tu cuenta.</p>
+              <p>Fotos, carruseles de hasta diez fotos, reels e historias, ahora o con fecha y hora. El carrusel sale en Instagram como carrusel, en Facebook como una publicación con varias fotos y en TikTok como carrusel de fotos; el reel, como reel en Facebook si es vertical y dura hasta 90 segundos (si no, como video de la página) y como video en TikTok. Las historias, con foto o con video, van a Instagram y a Facebook; en Facebook, el video va vertical. En Instagram, además, música en los reels, reel de prueba, encuesta o pregunta para comentar y las etiquetas de colaboración pagada y de hecho con IA; la de colaboración pagada pide tener activadas las herramientas de contenido de marca de tu cuenta.</p>
             </details>
             <details>
               <summary>¿Tengo que escribir un texto para cada red?</summary>
